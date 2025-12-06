@@ -1,0 +1,957 @@
+<!DOCTYPE html>
+<html lang="zxx">
+
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Link of CSS files -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/swiper.bundle.min.css">
+    <link rel="stylesheet" href="assets/css/scrollcue.min.css">
+    <link rel="stylesheet" href="assets/css/remixicon.css">
+    <link rel="stylesheet" href="assets/css/header.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/footer.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+
+    <title> Home </title>
+    <link rel="icon" type="image/png" href="assets/img/favicon.webp">
+</head>
+
+<body class="bg_dark">
+
+    <!--  Preloader Start -->
+    <div class="loader-wrapper">
+        <div class="loader"></div>
+        <div class="loader-section section-left"></div>
+        <div class="loader-section section-right"></div>
+    </div>
+    <!--  Preloader End -->
+
+<!-- Header Start -->
+    <div class="navbar-area style-one position-relative top-0 start-0 w-100" id="navbar">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg d-flex justify-content-between align-items-center">
+                <a class="navbar-brand" href="index.html">
+                    <img src="assets/img/logo-white.webp" alt="logo">
+                </a>
+                <div class="d-flex align-items-center d-lg-none">
+                    <div class="others-option d-flex flex-wrap align-items-center">
+                        <button type="button"
+                            class="search-btn d-flex flex-column align-items-center justify-content-center bg-transparent rounded-circle"
+                            data-bs-toggle="modal" data-bs-target="#searchModal">
+                            <img src="assets/img/icons/search.svg" alt="Image">
+                        </button>
+                        <a href="my-account.html"
+                            class="user-link d-flex flex-column align-items-center justify-content-center rounded-circle"><img
+                                src="assets/img/icons/user.svg" alt="Image"></a>
+                        <a href="cart.html"
+                            class="shopcart d-flex flex-column align-items-center justify-content-center position-relative rounded-circle"><img
+                                src="assets/img/icons/cart.svg" alt="Image"><span
+                                class="d-inline-block text-center rounded-circle text-white position-absolute">02</span></a>
+                    </div>
+                    <a class="navbar-toggler d-lg-none" data-bs-toggle="offcanvas" href="#navbarOffcanvas" role="button"
+                        aria-controls="navbarOffcanvas">
+                        <span class="burger-menu">
+                            <span class="top-bar"></span>
+                            <span class="middle-bar"></span>
+                            <span class="bottom-bar"></span>
+                        </span>
+                    </a>
+                </div>
+                <div class="collapse navbar-collapse">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item">
+                            <a href="index.html" class="dropdown-toggle nav-link">
+                                Home
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="about.html" class="nav-link">
+                                About Us
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="restaurant-menu.html" class="dropdown-toggle nav-link">
+                                Menu
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="gallery.html" class="nav-link">
+                                Gallery
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="contact-us.html" class="nav-link">
+                                Contact Us
+                            </a>
+                        </li>
+                    </ul>
+                    <div class="others-option d-flex align-items-center justify-content-end">
+                        <button type="button"
+                            class="search-btn d-flex flex-column align-items-center justify-content-center bg-transparent rounded-circle"
+                            data-bs-toggle="modal" data-bs-target="#searchModal">
+                            <img src="assets/img/icons/search.svg" alt="Image">
+                        </button>
+                        <a href="my-account.html"
+                            class="user-link d-flex flex-column align-items-center justify-content-center rounded-circle"><img
+                                src="assets/img/icons/user.svg" alt="Image"></a>
+                        <a href="cart.html"
+                            class="shopcart d-flex flex-column align-items-center justify-content-center position-relative rounded-circle">
+                            <img src="assets/img/icons/cart.svg" alt="Image">
+                            <span
+                                class="d-inline-block text-center rounded-circle text-white position-absolute">02</span>
+                        </a>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Start Responsive Navbar Area -->
+    <div class="responsive-navbar offcanvas offcanvas-end border-0" data-bs-backdrop="static" tabindex="-1"
+        id="navbarOffcanvas">
+        <div class="offcanvas-header">
+            <a href="index.html" class="logo d-inline-block">
+                <img src="assets/img/logo-white.webp" alt="Image">
+            </a>
+            <button type="button" class="close-btn bg-transparent position-relative lh-1 p-0 border-0"
+                data-bs-dismiss="offcanvas" aria-label="Close">
+                <i class="ri-close-line"></i>
+            </button>
+        </div>
+        <div class="offcanvas-body">
+            <ul class="responsive-menu">
+                <li class="responsive-menu-list"><a href="index.html" class="">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li class="responsive-menu-list"><a href="services.html">Services</a></li>
+                <li><a href="restaurant-menu.html">Menu</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact-us.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </div>
+    <!-- Header End -->
+    <!-- Hero Section Start -->
+    <div class="hero-section style-one position-relative index-1 overflow-hidden">
+        <img src="assets/img/hero/hero-img-1.webp" alt="Image" class="hero-img-one position-absolute start-0">
+        <img src="assets/img/hero/hero-bg-shape.webp" alt="Image" class="hero-bg-shape position-absolute start-0">
+        <div class="container position-relative index-1">
+            <img src="assets/img/hero/hero-img-3.webp" alt="Image" class="hero-img-two position-absolute">
+            <div class="hero-content">
+                <div class="hero-text" data-cue="slideInUp">
+
+                    <h1>
+                        <span>A Tasteful</span>
+                        <span>Journey</span>
+                        <span>Through</span>
+                        <span>Indian Veg & Non-Veg</span>
+
+                    </h1>
+                    <div class="hero-bg"></div>
+                </div>
+            </div>
+            <div class="circle-text-wrap position-absolute end-0">
+                <img src="assets/img/hero/text-2.webp" alt="Image" class="circle-text rotate">
+                <a href="book-a-table.html" class="position-absolute top-0 start-0 w-100 h-100 index-1"></a>
+            </div>
+        </div>
+    </div>
+    <!-- Hero Section End -->
+
+    <!-- Feature Section Start -->
+    <div class="bg-cod pt-130 pb-100">
+        <div class="container">
+            <div class="feature-card-wrap style-one d-flex flex-wrap justify-content-center">
+                <div class="feature-card position-relative mb-30" data-cue="slideInUp">
+                    <div class="feature-icon">
+                        <img src="assets/img/icons/cutlary.svg" alt="Icon">
+                    </div>
+                    <h3 class="fs-26"> Fresh Ingredients</h3>
+                    <p class="fw-bold">Only the finest, locally sourced vegetables, meats, and spices go into every dish
+                        we prepare.</p>
+                    <!-- <a href="cafe-menu.html" class="link style-one fw-bold fs-xxl-18">Discover More</a> -->
+                </div>
+                <div class="feature-card position-relative mb-30" data-cue="slideInUp">
+                    <div class="feature-icon">
+                        <img src="assets/img/icons/chef.svg" alt="Icon">
+                    </div>
+                    <h3 class="fs-26">Skilled Chefs</h3>
+                    <p class="fw-bold">Our expert chefs bring authentic Indian recipes to life with precision, passion,
+                        and experience.</p>
+                    <!-- <a href="cafe-menu.html" class="link style-one fs-xxl-18">Discover More</a> -->
+                </div>
+                <div class="feature-card position-relative mb-30" data-cue="slideInUp">
+                    <div class="feature-icon">
+                        <img src="assets/img/icons/lobstar.svg" alt="Icon">
+                    </div>
+                    <h3 class="fs-26"> Tandoori Specials</h3>
+                    <p class="fw-bold">Enjoy smoky, flavour-packed tandoori dishes – from juicy kebabs to crispy paneer
+                        tikka, straight from the clay oven.</p>
+                    <!-- <a href="cafe-menu.html" class="link style-one fs-xxl-18">Discover More</a> -->
+                </div>
+                <div class="feature-card position-relative mb-30" data-cue="slideInUp">
+                    <div class="feature-icon">
+                        <img src="assets/img/icons/coffee.svg" alt="Icon">
+                    </div>
+                    <h3 class="fs-26">Vegan & Vegetarian Friendly</h3>
+                    <p class="fw-bold">From paneer tikka to vegan thali, we offer a variety of plant-based options with
+                        no compromise on flavour.</p>
+                    <!-- <a href="cafe-menu.html" class="link style-one fs-xxl-18">Discover More</a> -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Feature Section End -->
+
+    <!-- About Section Start -->
+    <div class="about-wrap style-one position-relative index-1">
+        <img src="assets/img/about/about-shape-1.webp" alt="Image" class="about-shape position-absolute end-0">
+        <div class="section-bg-shape position-absolute top-0"></div>
+        <div class="container-fluid">
+            <div class="row align-items-center">
+                <div class="col-lg-6 ps-md-0" data-cue="slideInUp">
+                    <div class="about-bg bg-f"></div>
+                </div>
+                <div class="col-xl-5 offset-xl-1 col-lg-6" data-cue="slideInUp">
+                    <div class="about-content">
+                        <h2 class="section-title">Delicium Restoracia – Awesome Food for You</h2>
+                        <p class="fs-xxl-18">At Delicium Restoracia, we bring you a delightful blend of vegetarian and
+                            non-vegetarian Indian cuisine, prepared with authentic spices, fresh ingredients, and
+                            unmatched passion. </p>
+                        <p class="fs-xxl-18 mb-0">From rich curries and biryanis to sizzling tandoori dishes and
+                            comforting thalis, every plate is a celebration of Indian flavour. Whether you’re dining
+                            with family or craving something spicy and soulful, we have something perfect for you. </p>
+                        <!-- <a href="about.html" class="btn style-one">Read More</a> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- About Section End -->
+
+    <!-- Recipe Section Start -->
+    <div class="recipe-wrap style-one bg-cod pt-130 pb-100 position-relative index-1">
+        <img src="assets/img/shape-6.webp" alt="Image"
+            class="recipe-shape-one position-absolute bottom-0 start-0 sm-none">
+        <img src="assets/img/shape-9.webp" alt="Image" class="recipe-shape-two position-absolute end-0">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-5 col-lg-5 pe-xxl-46" data-cue="slideInUp">
+                    <h2 class="section-title mb-20">From Our Restaurant Menu</h2>
+                    <div class="recipe-promo-img">
+                        <img src="assets/img/recipes/recipe-1.webp" alt="Recipe">
+                    </div>
+                </div>
+                <div class="col-xl-7 col-lg-7 ps-xxl-48" data-cue="slideInUp">
+                    <div class="recipe-menu-wrapper">
+                        <!-- <div class="filter-recipe d-flex align-items-center justify-content-md-between">
+                                <ul class="nav nav-tabs recipe-tablist list-unstyle border-0" role="tablist">
+                                    <li class="nav-item">
+                                        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab_1" type="button" role="tab">Starter</button>
+                                    </li>
+                                    <li class="nav-item">
+                                        <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#tab_2" type="button" role="tab">Dishes</button>
+                                    </li>
+                                    <li class="nav-item">
+                                        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab_3" type="button" role="tab">Desserts</button>
+                                    </li>
+                                    <li class="nav-item">
+                                        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#tab_4" type="button" role="tab">Drink & Wines</button>
+                                    </li>
+                                </ul>
+                                <a href="cafe-menu.html" class="btn style-two">View All Menu</a>
+                            </div> -->
+                        <div class="tab-content recipe-tab-content">
+                            <div class="tab-pane fade" id="tab_1" role="tabpanel">
+                                <div class="recipe-card-wrap" data-cue="slideInUp">
+                                    <div class="recipe-card style-one d-flex flex-wrap align-items-center">
+                                        <div class="recipe-img round-10">
+                                            <img src="assets/img/recipes/recipe-5.webp" alt="Image" class="round-10">
+                                        </div>
+                                        <div class="recipe-info">
+                                            <div class="recipe-title d-flex align-items-center justify-content-between">
+                                                <h3 class="f-primary fs-24 mb-0">Tandoori Chicken Skewers</h3>
+                                                <h6 class="f-primary fs-24 text_primary text-end mb-0">300.00</h6>
+                                            </div>
+                                            <p class="mb-0">Tender chicken marinated in spiced yogurt and grilled in a traditional clay oven for that smoky, irresistible flavor.</p>
+                                        </div>
+                                    </div>
+                                    <div class="recipe-card style-one d-flex flex-wrap align-items-center">
+                                        <div class="recipe-img round-10">
+                                            <img src="assets/img/recipes/recipe-6.webp" alt="Image" class="round-10">
+                                        </div>
+                                        <div class="recipe-info">
+                                            <div class="recipe-title d-flex align-items-center justify-content-between">
+                                                <h3 class="f-primary fs-24 mb-0"> Paneer Tikka Salad</h3>
+                                                <h6 class="f-primary fs-24 text_primary text-end mb-0">340.00</h6>
+                                            </div>
+                                            <p class="mb-0">Grilled cottage cheese cubes tossed with fresh greens, mint dressing, and a touch of lemon zest. A perfect fusion of taste and health.</p>
+                                        </div>
+                                    </div>
+                                    <div class="recipe-card style-one d-flex flex-wrap align-items-center">
+                                        <div class="recipe-img round-10">
+                                            <img src="assets/img/recipes/recipe-7.webp" alt="Image" class="round-10">
+                                        </div>
+                                        <div class="recipe-info">
+                                            <div class="recipe-title d-flex align-items-center justify-content-between">
+                                                <h3 class="f-primary fs-24 mb-0">Mutton Rogan Josh</h3>
+                                                <h6 class="f-primary fs-24 text_primary text-end mb-0">200.00</h6>
+                                            </div>
+                                            <p class="mb-0">Slow-cooked mutton in a rich, aromatic Kashmiri-style gravy — a royal non-veg delicacy.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade show active" id="tab_2" role="tabpanel">
+                                <div class="recipe-card-wrap">
+                                    <div class="recipe-card style-one d-flex flex-wrap align-items-center">
+                                        <div class="recipe-img round-10">
+                                            <img src="assets/img/recipes/recipe-2.webp" alt="Image" class="round-10">
+                                        </div>
+                                        <div class="recipe-info">
+                                            <div class="recipe-title d-flex align-items-center justify-content-between">
+                                                <h3 class="f-primary fs-24 mb-0">Tandoori Chicken Skewers</h3>
+                                                <h6 class="f-primary fs-24 text_primary text-end mb-0">300.00</h6>
+                                            </div>
+                                            <p class="mb-0">Tender chicken marinated in spiced yogurt and grilled in a traditional clay oven for that smoky, irresistible flavor.</p>
+                                        </div>
+                                    </div>
+                                    <div class="recipe-card style-one d-flex flex-wrap align-items-center">
+                                        <div class="recipe-img round-10">
+                                            <img src="assets/img/recipes/recipe-3.webp" alt="Image" class="round-10">
+                                        </div>
+                                        <div class="recipe-info">
+                                            <div class="recipe-title d-flex align-items-center justify-content-between">
+                                                <h3 class="f-primary fs-24 mb-0"> Paneer Tikka Salad</h3>
+                                                <h6 class="f-primary fs-24 text_primary text-end mb-0">320.00</h6>
+                                            </div>
+                                            <p class="mb-0">Grilled cottage cheese cubes tossed with fresh greens, mint dressing, and a touch of lemon zest. A perfect fusion of taste and health.</p>
+                                        </div>
+                                    </div>
+                                    <div class="recipe-card style-one d-flex flex-wrap align-items-center">
+                                        <div class="recipe-img round-10">
+                                            <img src="assets/img/recipes/recipe-4.webp" alt="Image" class="round-10">
+                                        </div>
+                                        <div class="recipe-info">
+                                            <div class="recipe-title d-flex align-items-center justify-content-between">
+                                                <h3 class="f-primary fs-24 mb-0">Mutton Rogan Josh</h3>
+                                                <h6 class="f-primary fs-24 text_primary text-end mb-0">340.00</h6>
+                                            </div>
+                                            <p class="mb-0">Slow-cooked mutton in a rich, aromatic Kashmiri-style gravy — a royal non-veg delicacy.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="tab_3" role="tabpanel">
+                                <div class="recipe-card-wrap">
+                                    <div class="recipe-card style-one d-flex flex-wrap align-items-center">
+                                        <div class="recipe-img round-10">
+                                            <img src="assets/img/recipes/recipe-6.webp" alt="Image" class="round-10">
+                                        </div>
+                                        <div class="recipe-info">
+                                            <div class="recipe-title d-flex align-items-center justify-content-between">
+                                                <h3 class="f-primary fs-24 mb-0">Tender Octopus</h3>
+                                                <h6 class="f-primary fs-24 text_primary text-end mb-0">34.00</h6>
+                                            </div>
+                                            <p class="mb-0">Amet minim mollit non deserunt ullamco est sit aliqua dolor
+                                                do amet sint. Velit officia</p>
+                                        </div>
+                                    </div>
+                                    <div class="recipe-card style-one d-flex flex-wrap align-items-center">
+                                        <div class="recipe-img round-10">
+                                            <img src="assets/img/recipes/recipe-4.webp" alt="Image" class="round-10">
+                                        </div>
+                                        <div class="recipe-info">
+                                            <div class="recipe-title d-flex align-items-center justify-content-between">
+                                                <h3 class="f-primary fs-24 mb-0">Chicken Skewers</h3>
+                                                <h6 class="f-primary fs-24 text_primary text-end mb-0">40.00</h6>
+                                            </div>
+                                            <p class="mb-0">Amet minim mollit non deserunt ullamco est sit aliqua dolor
+                                                do amet sint. Velit officia</p>
+                                        </div>
+                                    </div>
+                                    <div class="recipe-card style-one d-flex flex-wrap align-items-center">
+                                        <div class="recipe-img round-10">
+                                            <img src="assets/img/recipes/recipe-3.webp" alt="Image" class="round-10">
+                                        </div>
+                                        <div class="recipe-info">
+                                            <div class="recipe-title d-flex align-items-center justify-content-between">
+                                                <h3 class="f-primary fs-24 mb-0">Foie GLyonnaise Saladras</h3>
+                                                <h6 class="f-primary fs-24 text_primary text-end mb-0">30.00</h6>
+                                            </div>
+                                            <p class="mb-0">Amet minim mollit non deserunt ullamco est sit aliqua dolor
+                                                do amet sint. Velit officia</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="tab_4" role="tabpanel">
+                                <div class="recipe-card-wrap">
+                                    <div class="recipe-card style-one d-flex flex-wrap align-items-center">
+                                        <div class="recipe-img round-10">
+                                            <img src="assets/img/recipes/recipe-7.webp" alt="Image" class="round-10">
+                                        </div>
+                                        <div class="recipe-info">
+                                            <div class="recipe-title d-flex align-items-center justify-content-between">
+                                                <h3 class="f-primary fs-24 mb-0">Thinly Sliced Brittany</h3>
+                                                <h6 class="f-primary fs-24 text_primary text-end mb-0">50.00</h6>
+                                            </div>
+                                            <p class="mb-0">Amet minim mollit non deserunt ullamco est sit aliqua dolor
+                                                do amet sint. Velit officia</p>
+                                        </div>
+                                    </div>
+                                    <div class="recipe-card style-one d-flex flex-wrap align-items-center">
+                                        <div class="recipe-img round-10">
+                                            <img src="assets/img/recipes/recipe-6.webp" alt="Image" class="round-10">
+                                        </div>
+                                        <div class="recipe-info">
+                                            <div class="recipe-title d-flex align-items-center justify-content-between">
+                                                <h3 class="f-primary fs-24 mb-0">Tender Octopus</h3>
+                                                <h6 class="f-primary fs-24 text_primary text-end mb-0">34.00</h6>
+                                            </div>
+                                            <p class="mb-0">Amet minim mollit non deserunt ullamco est sit aliqua dolor
+                                                do amet sint. Velit officia</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Recipe Section End -->
+
+    <!-- Category Section Start -->
+    <div class="category-wrap position-relative pt-130 pb-100">
+        <div class="section-bg-shape position-absolute top-0"></div>
+        <div class="container">
+            <div class="row">
+                <div class="col-xxl-6 offset-xxl-3 col-xl-6 offset-xl-3" data-cue="slideInUp">
+                    <h2 class="section-title text-center mb-40">Choose Your Best Food From Categories</h2>
+                </div>
+            </div>
+            <div class="category-card-wrap d-flex flex-wrap justify-content-center">
+                <div class="cat-card style-one position-relative mb-30" data-cue="slideInUp">
+                    <div
+                        class="cat-img position-relative d-flex flex-column align-items-center justify-content-center rounded-circle mx-auto transition">
+                        <img src="assets/img/category/cat-1.webp" alt="Category Image"
+                            class="rounded-circle d-block mx-auto">
+                    </div>
+                    <h3 class="fs-24 text-center mb-0 transition">Salad Bowl</h3>
+                    <a href="cafe-menu.html" class="position-absolute top-0 start-0 w-100 h-100"></a>
+                </div>
+                <div class="cat-card style-one position-relative mb-30" data-cue="slideInUp">
+                    <div
+                        class="cat-img position-relative d-flex flex-column align-items-center justify-content-center rounded-circle mx-auto transition">
+                        <img src="assets/img/category/cat-2.webp" alt="Category Image"
+                            class="rounded-circle d-block mx-auto">
+                    </div>
+                    <h3 class="fs-24 text-center mb-0 transition">Chicken Kathi Roll</h3>
+                    <a href="cafe-menu.html" class="position-absolute top-0 start-0 w-100 h-100"></a>
+                </div>
+                <div class="cat-card style-one position-relative mb-30" data-cue="slideInUp">
+                    <div
+                        class="cat-img position-relative d-flex flex-column align-items-center justify-content-center rounded-circle mx-auto transition">
+                        <img src="assets/img/category/cat-3.webp" alt="Category Image"
+                            class="rounded-circle d-block mx-auto">
+                    </div>
+                    <h3 class="fs-24 text-center mb-0 transition">Tandoori Prawns</h3>
+                    <a href="cafe-menu.html" class="position-absolute top-0 start-0 w-100 h-100"></a>
+                </div>
+                <div class="cat-card style-one position-relative mb-30" data-cue="slideInUp">
+                    <div
+                        class="cat-img position-relative d-flex flex-column align-items-center justify-content-center rounded-circle mx-auto transition">
+                        <img src="assets/img/category/cat-4.webp" alt="Category Image"
+                            class="rounded-circle d-block mx-auto">
+                    </div>
+                    <h3 class="fs-24 text-center mb-0 transition">Desi Masala Burger</h3>
+                    <a href="cafe-menu.html" class="position-absolute top-0 start-0 w-100 h-100"></a>
+                </div>
+                <div class="cat-card style-one position-relative mb-30" data-cue="slideInUp">
+                    <div
+                        class="cat-img position-relative d-flex flex-column align-items-center justify-content-center rounded-circle mx-auto transition">
+                        <img src="assets/img/category/cat-5.webp" alt="Category Image"
+                            class="rounded-circle d-block mx-auto">
+                    </div>
+                    <h3 class="fs-24 text-center mb-0 transition"> South Indian Filter Coffee</h3>
+                    <a href="cafe-menu.html" class="position-absolute top-0 start-0 w-100 h-100"></a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Category Section End -->
+
+    <!-- Video Section Start -->
+    <div class="video-bg style-one video-bg-1 bg-f position-relative index-1">
+        <div class="play-now text-center position-absolute index-1">
+            <span
+                class="play-icon ripple d-flex flex-column align-items-center justify-content-center rounded-circle text-white mx-auto transition"><i
+                    class="ri-play-fill"></i></span>
+            <span class="play-text f-secondary d-block transition sm-none">Play Video</span>
+            <a data-fslightbox="" href="https://www.youtube.com/watch?v=QIWJrpkFObM"
+                class="position-absolute top-0 start-0 w-100 h-100"></a>
+        </div>
+    </div>
+    <!-- Video Section End -->
+
+    <!-- testimonials Section Start -->
+    <div class="testimonial-wrap style-one bg-cod overflow-hidden position-relative ptb-130">
+        <img src="assets/img/shape-12.webp" alt="Image" class="testimonial-shape-one position-absolute start-0">
+        <img src="assets/img/shape-13.webp" alt="Image" class="testimonial-shape-two position-absolute ">
+        <div class="container">
+            <div class="testimonial-slider-one swiper" data-cue="slideInUp">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="testimonial-card style-one text-center">
+                            <ul class="rating list-unstyle">
+                                <li><img src="assets/img/icons/star.svg" alt="Image"></li>
+                                <li><img src="assets/img/icons/star.svg" alt="Image"></li>
+                                <li><img src="assets/img/icons/star.svg" alt="Image"></li>
+                                <li><img src="assets/img/icons/star.svg" alt="Image"></li>
+                                <li><img src="assets/img/icons/star.svg" alt="Image"></li>
+                            </ul>
+                            <span class="fs-xxl-20 fw-bold">4.8/5.0</span>
+                            <h2 class="fs-40">What Our Guest Are Saying</h2>
+                            <p class="text-white">“If you are going to use a passage of Lorem Ipsum, you need to be sure
+                                there isn't anything embarrassing hidden in the middle of text. All the Lorem Ipsum
+                                generators on the Internet tend to repeat predefined chunks as necessary, making this
+                                the first true generator on the Internet. It uses a dictionary of over 200 Latin words,
+                                combined with”</p>
+                            <h5 class="fs-24 f-primary fw-normal">Caroline Murray</h5>
+                            <span class="d-block lh-1">IUBA - Founder</span>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="testimonial-card style-one text-center">
+                            <ul class="rating list-unstyle">
+                                <li><img src="assets/img/icons/star.svg" alt="Image"></li>
+                                <li><img src="assets/img/icons/star.svg" alt="Image"></li>
+                                <li><img src="assets/img/icons/star.svg" alt="Image"></li>
+                                <li><img src="assets/img/icons/star.svg" alt="Image"></li>
+                                <li><img src="assets/img/icons/star.svg" alt="Image"></li>
+                            </ul>
+                            <span class="fs-xxl-20 fw-bold">4.4/5.0</span>
+                            <h2 class="fs-40">What Our Guest Are Saying</h2>
+                            <p class="text-white">“Lorem Ipsum if you are going to use a passage of you need to be sure
+                                there isn't anything embarrassing hidden in the middle of text. All the Lorem Ipsum
+                                generators on the Internet tend to repeat predefined chunks as necessary, making this
+                                the first true generator on the Internet. It uses a dictionary of over 200 Latin words,
+                                combined with”</p>
+                            <h5 class="fs-24 f-primary fw-normal">Phil Heath</h5>
+                            <span class="d-block lh-1">Enterprenaur</span>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="testimonial-card style-one text-center">
+                            <ul class="rating list-unstyle">
+                                <li><img src="assets/img/icons/star.svg" alt="Image"></li>
+                                <li><img src="assets/img/icons/star.svg" alt="Image"></li>
+                                <li><img src="assets/img/icons/star.svg" alt="Image"></li>
+                                <li><img src="assets/img/icons/star.svg" alt="Image"></li>
+                                <li><img src="assets/img/icons/star.svg" alt="Image"></li>
+                            </ul>
+                            <span class="fs-xxl-20 fw-bold">4.5/5.0</span>
+                            <h2 class="fs-40">What Our Guest Are Saying</h2>
+                            <p class="text-white">“A passage if you are going to use a of Lorem Ipsum, you need to be
+                                sure there isn't anything embarrassing hidden in the middle of text. All the Lorem Ipsum
+                                generators on the Internet tend to repeat predefined chunks as necessary, making this
+                                the first true generator on the Internet. It uses a dictionary of over 200 Latin words,
+                                combined with”</p>
+                            <h5 class="fs-24 f-primary fw-normal">Robert Moor</h5>
+                            <span class="d-block lh-1">Teacher</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-btn testimonial-slider-btn">
+                    <div
+                        class="prev-btn d-flex flex-column align-items-center justify-content-center rounded-circle overflow-hidden transition">
+                        <i class="ri-arrow-left-s-line"></i>
+                    </div>
+                    <div
+                        class="next-btn d-flex flex-column align-items-center justify-content-center rounded-circle overflow-hidden transition">
+                        <i class="ri-arrow-right-s-line"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- testimonials Section End -->
+
+    <!-- Team Section Start -->
+    <div class="team-wrapper style-one position-relative index-1 ptb-130">
+        <img src="assets/img/shape-11.webp" alt="Image" class="team-shape-one position-absolute start-0">
+        <img src="assets/img/shape-10.webp" alt="Image" class="team-shape-one position-absolute end-0">
+        <div class="section-bg-shape position-absolute top-0"></div>
+        <div class="container">
+            <div class="row mb-30">
+                <div class="col-md-8" data-cue="slideInUp">
+                    <h2 class="section-title">Meet Our Professionals</h2>
+                </div>
+                <div class="col-md-4 mt-sm-20">
+                    <div class="slider-btn team-slider-btn d-flex justify-content-md-end">
+                        <div
+                            class="prev-btn d-flex flex-column align-items-center justify-content-center rounded-circle overflow-hidden transition">
+                            <i class="ri-arrow-left-s-line"></i>
+                        </div>
+                        <div
+                            class="next-btn d-flex flex-column align-items-center justify-content-center rounded-circle overflow-hidden transition">
+                            <i class="ri-arrow-right-s-line"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="team-slider swiper" data-cue="slideInUp">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="team-card">
+                            <div class="team-img overflow-hidden round-10">
+                                <img src="assets/img/team/team-1.webp" alt="Image" class="round-10 transition">
+                            </div>
+                            <h3 class="fs-24">Christian Cameron</h3>
+                            <span>Assistant Chef</span>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="team-card">
+                            <div class="team-img overflow-hidden round-10">
+                                <img src="assets/img/team/team-2.webp" alt="Image" class="round-10 transition">
+                            </div>
+                            <h3 class="fs-24">Caroline Murray</h3>
+                            <span>Chef</span>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="team-card">
+                            <div class="team-img overflow-hidden round-10">
+                                <img src="assets/img/team/team-3.webp" alt="Image" class="round-10 transition">
+                            </div>
+                            <h3 class="fs-24">Lisa Paterson</h3>
+                            <span>Manager</span>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="team-card">
+                            <div class="team-img overflow-hidden round-10">
+                                <img src="assets/img/team/team-4.webp" alt="Image" class="round-10 transition">
+                            </div>
+                            <h3 class="fs-24">Chris Sanderson</h3>
+                            <span>Assistant Chef</span>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="team-card">
+                            <div class="team-img overflow-hidden round-10">
+                                <img src="assets/img/team/team-5.webp" alt="Image" class="round-10 transition">
+                            </div>
+                            <h3 class="fs-24">Stephen Macgrath</h3>
+                            <span>Waiter</span>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="team-card">
+                            <div class="team-img overflow-hidden round-10">
+                                <img src="assets/img/team/team-6.webp" alt="Image" class="round-10 transition">
+                            </div>
+                            <h3 class="fs-24">Penelope Lee</h3>
+                            <span>Bartender</span>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="team-card">
+                            <div class="team-img overflow-hidden round-10">
+                                <img src="assets/img/team/team-7.webp" alt="Image" class="round-10 transition">
+                            </div>
+                            <h3 class="fs-24">Chris Fargunson</h3>
+                            <span>Assistant Chef</span>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="team-card">
+                            <div class="team-img overflow-hidden round-10">
+                                <img src="assets/img/team/team-8.webp" alt="Image" class="round-10 transition">
+                            </div>
+                            <h3 class="fs-24">Virginia kelly</h3>
+                            <span>Senior Chef</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Team Section End -->
+
+    <!-- Reservation Start -->
+    <div class="reservation-wrap style-one bg-cod position-relative index-1 ptb-130">
+        <img src="assets/img/shape-3.webp" alt="Image" class="section-shape-one position-absolute end-0">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- <div class="col-xl-7 col-lg-6" data-cue="slideInUp">
+                        <div class="reservation-box position-relative">
+                            <h3>Make A Reserve</h3>
+                            <form action="#">
+                                <div class="row">
+                                    <div class="col-12">
+                                        <div class="form-group mb-20">
+                                            <input type="text" placeholder="Name" class="fs-xxl-20 text-white border-0 round-5">
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="form-group mb-20">
+                                            <input type="text" placeholder="Phone" class="fs-xxl-20 text-white border-0 round-5">
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="form-group mb-20">
+                                            <select class="fs-xxl-20 text-white border-0 round-5">
+                                                <option value="0">Persons</option>
+                                                <option value="1">2 Persons</option>
+                                                <option value="2">3 Persons</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-group mb-20">
+                                            <input type="date" class="fs-xxl-20 text-white border-0 round-5">
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-group mb-20">
+                                            <input type="time" class="fs-xxl-20 text-white border-0 round-5">
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6 col-12">
+                                        <button class="btn style-one fs-xxl-20 round-5 d-block w-100" type="submit">Book A Table</button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div> -->
+                <div class="col-12 flex justify-content-center" data-cue="slideInUp">
+                    <div class="reservation-content col-12">
+                        <h2 class="section-title">Enhancing Your Feelings</h2>
+                        <p class="subpara">From signature delights like Butter Chicken and Paneer Lababdar to house specials like Tandoori Broccoli and Hyderabadi Dum Biryani, every bite is crafted to elevate your dining experience.</p>
+                        <div class="counter-card-wrap d-flex flex-wrap">
+                            <div class="counter-card">
+                                <h4><span class="counter">70</span>+</h4>
+                                <p class="fw-bold mb-0 text-white">Clients Every Day</p>
+                            </div>
+                            <div class="counter-card">
+                                <h4><span class="counter">110</span>+</h4>
+                                <p class="fw-bold mb-0 text-white">Great Moments</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Reservation End -->
+
+    <!-- Blog Section Start -->
+    <!-- <div class="blog-wrapper position-relative index-1 pt-130 pb-100">
+        <div class="section-bg-shape position-absolute top-0"></div>
+        <div class="container">
+            <div class="row">
+                <div class="col-xxl-5 col-xl-6 col-lg-5" data-cue="slideInUp">
+                    <h2 class="section-title text-white mb-30">Useful Articles From Our Blog</h2>
+                </div>
+            </div>
+            <div class="row justify-content-center gx-xxl-25">
+                <div class="col-xl-4 col-md-6" data-cue="slideInUp">
+                    <div class="blog-card style-one mb-30 position-relative">
+                        <div class="blog-img round-5 overflow-hidden">
+                            <img src="assets/img/blog/blog-1.webp" alt="Image" class="round-5 transition">
+                            <a href="posts-by-date.html"
+                                class="blog-date f-secondary text-center position-absolute top-0 transition">18
+                                <br>Dec</a>
+                        </div>
+                        <ul class="blog-metainfo list-unstyle">
+                            <li class="fs-xxl-20 fw-bold position-relative">By <a href="posts-by-author.html">Admin</a>
+                            </li>
+                            <li class="fs-xxl-20 fw-bold position-relative">No Comment</li>
+                        </ul>
+                        <h3 class="fs-26 mb-0"><a href="blog-details-left-sidebar.html">The Best Events In Our
+                                Restaurant With Awesome Dishes</a></h3>
+                    </div>
+                </div>
+                <div class="col-xl-4 col-md-6" data-cue="slideInUp">
+                    <div class="blog-card style-one mb-30 position-relative">
+                        <div class="blog-img round-5 overflow-hidden">
+                            <img src="assets/img/blog/blog-2.webp" alt="Image" class="round-5 transition">
+                            <a href="posts-by-date.html"
+                                class="blog-date f-secondary text-center position-absolute top-0 transition">20
+                                <br>Dec</a>
+                        </div>
+                        <ul class="blog-metainfo list-unstyle">
+                            <li class="fs-xxl-20 fw-bold position-relative">By <a href="posts-by-author.html">Admin</a>
+                            </li>
+                            <li class="fs-xxl-20 fw-bold position-relative">No Comment</li>
+                        </ul>
+                        <h3 class="fs-26 mb-0"><a href="blog-details-left-sidebar.html">Classy Sauces To Make Meat Melt
+                                In Your Mouth</a></h3>
+                    </div>
+                </div>
+                <div class="col-xl-4 col-md-6" data-cue="slideInUp">
+                    <div class="blog-card style-one mb-30 position-relative">
+                        <div class="blog-img round-5 overflow-hidden">
+                            <img src="assets/img/blog/blog-3.webp" alt="Image" class="round-5 transition">
+                            <a href="posts-by-date.html"
+                                class="blog-date f-secondary text-center position-absolute top-0 transition">25
+                                <br>Dec</a>
+                        </div>
+                        <ul class="blog-metainfo list-unstyle">
+                            <li class="fs-xxl-20 fw-bold position-relative">By <a href="posts-by-author.html">Admin</a>
+                            </li>
+                            <li class="fs-xxl-20 fw-bold position-relative">No Comment</li>
+                        </ul>
+                        <h3 class="fs-26 mb-0"><a href="blog-details-left-sidebar.html">New Interior Design In Our
+                                Delicium Restaurant</a></h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div> -->
+    <!-- Blog Section End -->
+
+    <!-- Footer Start -->
+    <footer class="footer-wrap style-one position-relative index-1 pt-130">
+        <img src="assets/img/shape-1.webp" alt="Image" class="footer-shape position-absolute top-0 moveHorizontal">
+        <div class="footer-top">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-xxl-6 col-xl-6 col-lg-5 col-md-4">
+                        <a href="index.html" class="logo">
+                            <img src="assets/img/logo-white.webp" alt="Logo">
+                        </a>
+                    </div>
+                    <div class="col-xxl-5 offset-xxl-1 col-xl-6 col-lg-7 col-md-8 ps-xxl-4">
+                        <div class="footer-widget">
+                            <h2 class="text-white mb-20">Our Newsletter</h2>
+                            <form action="#" class="subscribe-form position-relative">
+                                <input type="email" placeholder="Your Email" class="w-100 h-60 text-white border-0">
+                                <button type="submit"
+                                    class="border-0 text-white fw-bold position-absolute transition">Subscribe</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="footer-widget-wrapper d-flex flex-wrap pb-30">
+                <div class="footer-widget mr-2 overflow-hidden w-10 position-relative mb-30">
+                    <div class="footer-logo" href="index.html">
+                    <img src="assets/img/logo-white.webp" alt="logo">
+                        <div class="col-12 mt-4">
+                        <p class="text-secondary">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Adipisci, ullam!</p>
+                    </div>
+                 </div>
+                </div>
+                <div class="footer-widget position-relative mb-30">
+                   <!--<h3 class="footer-widget-title fw-semibold text-white">Company Link</h3>-->
+                    <ul class="footer-menu list-unstyle mt-5">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="restaurant-menu.html">Menu</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact-us.html">Contact</a></li>
+                      
+                    </ul>
+                </div>
+                <div class="footer-widget position-relative mb-30">
+                    <h3 class="footer-widget-title fw-semibold text-white">Working Hours</h3>
+                    <ul class="working-hours list-unstyle">
+                        <li class="position-relative fs-xxl-18">
+                            <span class="d-block text_primary">Sunday - Thursday</span>
+                            <span class="d-block">08:00 am - 09:00 pm</span>
+                        </li>
+                        <li class="position-relative fs-xxl-18">
+                            <span class="d-block text_primary">Only Friday</span>
+                            <span class="d-block">03:00 pm - 09:00 pm</span>
+                        </li>
+                        <li class="position-relative fs-xxl-18">
+                            <span class="d-block text_primary">Saturday</span>
+                            <span class="d-block">Closed</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-widget position-relative mb-30">
+                    <h3 class="footer-widget-title fw-semibold text-white">Contacts</h3>
+                    <ul class="contact-info list-unstyle">
+                        <li class="position-relative fs-xxl-18"><span class="position-absolute start-0"><img
+                                    src="assets/img/icons/phone.svg" alt="Image"></span><a href="tel:7987654321">7987654321</a></li>
+                        <li class="position-relative fs-xxl-18"><span class="position-absolute start-0"><img
+                                    src="assets/img/icons/mail.svg" alt="Image"></span><a
+                                href="mailto:careers@indusgroup.co.in"><span
+                                    class="__cf_email__"
+                                    data-cfemail="533a3d353c13362732217d303c3e"></span>careers@indusgroup.co.in</a></li>
+                       
+                        <li class="position-relative fs-xxl-18"><span class="position-absolute start-0"><img
+                                    src="assets/img/icons/map.svg" alt="Image"></span>
+Flat No. 502, Galaxy Heights,
+Link Road, Andheri West,
+Mumbai – 400053,
+Maharashtra, India
+
+</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="row align-items-center ">
+                    <div class="col-12 flex flex-column  align-items-center">
+                        <div class="text-center">
+                            <span class="">Copyright &copy; 2025 <a class="text-white" href="index.html"></a> All
+                                Right
+                                Reserved.</span> <br>
+                            <span>Designed and Managed by <a class="text-white" href="https://webniqueds.com/"> Webnique
+                                    Digital Solutions</a></span>
+                        </div>
+                        <div class="text-center mt-3">
+                            <ul class="social-profile style-one list-unstyle">
+                                <li><a href="https://www.facebook.com/" target="_blank"
+                                        class="d-flex flex-column align-items-center justify-content-center rounded-circle position-relative overflow-hidden"><i
+                                            class="ri-facebook-fill"></i></a></li>
+                                <li><a href="https://www.twitter.com/" target="_blank"
+                                        class="d-flex flex-column align-items-center justify-content-center rounded-circle position-relative overflow-hidden"><i
+                                            class="ri-twitter-x-line"></i></a></li>
+                                <li><a href="https://www.linkedin.com/" target="_blank"
+                                        class="d-flex flex-column align-items-center justify-content-center rounded-circle position-relative overflow-hidden"><i
+                                            class="ri-linkedin-fill"></i></a></li>
+                                <li><a href="https://www.instagram.com/" target="_blank"
+                                        class="d-flex flex-column align-items-center justify-content-center rounded-circle position-relative overflow-hidden"><i
+                                            class="ri-instagram-line"></i></a></li>
+                                <li><a href="https://web.whatsapp.com/" target="_blank"
+                                        class="d-flex flex-column align-items-center justify-content-center rounded-circle position-relative overflow-hidden"><i
+                                            class="ri-whatsapp-line"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Footer End -->
+
+    <!-- Back to Top -->
+    <button type="button" id="backtotop" class="position-fixed text-center border-0 p-0">
+        <i class="ri-arrow-up-line"></i>
+    </button>
+
+    <!-- Link of JS files -->
+    <script data-cfasync="false" src="../../cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/swiper-bundle.min.js"></script>
+    <script src="assets/js/fslightbox.js"></script>
+    <script src="assets/js/scrollcue.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

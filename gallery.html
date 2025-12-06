@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="zxx">
+    <head>
+        <!-- Required meta tags -->
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        
+        <!-- Link of CSS files -->
+        <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+        <link rel="stylesheet" href="assets/css/swiper.bundle.min.css">
+        <link rel="stylesheet" href="assets/css/scrollcue.min.css">
+        <link rel="stylesheet" href="assets/css/remixicon.css">
+        <link rel="stylesheet" href="assets/css/header.css">
+        <link rel="stylesheet" href="assets/css/style.css">
+        <link rel="stylesheet" href="assets/css/footer.css">
+        <link rel="stylesheet" href="assets/css/responsive.css">
+
+        <title> Gallery </title>
+        <link rel="icon" type="image/png" href="assets/img/favicon.webp">
+    </head>
+    <body class="bg_dark">
+
+        <!--  Preloader Start -->
+        <div class="loader-wrapper">
+            <div class="loader"></div>
+            <div class="loader-section section-left"></div>
+            <div class="loader-section section-right"></div>
+        </div>
+        <!--  Preloader End -->
+<!-- Header Start -->
+    <div class="navbar-area style-one position-relative top-0 start-0 w-100" id="navbar">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg d-flex justify-content-between align-items-center">
+                <a class="navbar-brand" href="index.html">
+                    <img src="assets/img/logo-white.webp" alt="logo">
+                </a>
+                <div class="d-flex align-items-center d-lg-none">
+                    <div class="others-option d-flex flex-wrap align-items-center">
+                        <button type="button"
+                            class="search-btn d-flex flex-column align-items-center justify-content-center bg-transparent rounded-circle"
+                            data-bs-toggle="modal" data-bs-target="#searchModal">
+                            <img src="assets/img/icons/search.svg" alt="Image">
+                        </button>
+                        <a href="my-account.html"
+                            class="user-link d-flex flex-column align-items-center justify-content-center rounded-circle"><img
+                                src="assets/img/icons/user.svg" alt="Image"></a>
+                        <a href="cart.html"
+                            class="shopcart d-flex flex-column align-items-center justify-content-center position-relative rounded-circle"><img
+                                src="assets/img/icons/cart.svg" alt="Image"><span
+                                class="d-inline-block text-center rounded-circle text-white position-absolute">02</span></a>
+                    </div>
+                    <a class="navbar-toggler d-lg-none" data-bs-toggle="offcanvas" href="#navbarOffcanvas" role="button"
+                        aria-controls="navbarOffcanvas">
+                        <span class="burger-menu">
+                            <span class="top-bar"></span>
+                            <span class="middle-bar"></span>
+                            <span class="bottom-bar"></span>
+                        </span>
+                    </a>
+                </div>
+                <div class="collapse navbar-collapse">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item">
+                            <a href="index.html" class="dropdown-toggle nav-link">
+                                Home
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="about.html" class="nav-link">
+                                About Us
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="restaurant-menu.html" class="dropdown-toggle nav-link">
+                                Menu
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="gallery.html" class="nav-link">
+                                Gallery
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="contact-us.html" class="nav-link">
+                                Contact Us
+                            </a>
+                        </li>
+                    </ul>
+                    <div class="others-option d-flex align-items-center justify-content-end">
+                        <button type="button"
+                            class="search-btn d-flex flex-column align-items-center justify-content-center bg-transparent rounded-circle"
+                            data-bs-toggle="modal" data-bs-target="#searchModal">
+                            <img src="assets/img/icons/search.svg" alt="Image">
+                        </button>
+                        <a href="my-account.html"
+                            class="user-link d-flex flex-column align-items-center justify-content-center rounded-circle"><img
+                                src="assets/img/icons/user.svg" alt="Image"></a>
+                        <a href="cart.html"
+                            class="shopcart d-flex flex-column align-items-center justify-content-center position-relative rounded-circle">
+                            <img src="assets/img/icons/cart.svg" alt="Image">
+                            <span
+                                class="d-inline-block text-center rounded-circle text-white position-absolute">02</span>
+                        </a>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Start Responsive Navbar Area -->
+    <div class="responsive-navbar offcanvas offcanvas-end border-0" data-bs-backdrop="static" tabindex="-1"
+        id="navbarOffcanvas">
+        <div class="offcanvas-header">
+            <a href="index.html" class="logo d-inline-block">
+                <img src="assets/img/logo-white.webp" alt="Image">
+            </a>
+            <button type="button" class="close-btn bg-transparent position-relative lh-1 p-0 border-0"
+                data-bs-dismiss="offcanvas" aria-label="Close">
+                <i class="ri-close-line"></i>
+            </button>
+        </div>
+        <div class="offcanvas-body">
+            <ul class="responsive-menu">
+                <li class="responsive-menu-list"><a href="index.html" class="">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li class="responsive-menu-list"><a href="services.html">Services</a></li>
+                <li><a href="restaurant-menu.html">Menu</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact-us.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </div>
+    <!-- Header End -->
+
+        <!-- Breadcrumb Section Start -->
+        <div class="breadcrumb-wrap bg-mild position-relative">
+            <img src="assets/img/breadcrumb/br-shape-1.webp" alt="Image" class="br-shape-one position-absolute sm-none bounce">
+            <img src="assets/img/breadcrumb/br-shape-2.webp" alt="Image" class="br-shape-two position-absolute sm-none moveHorizontal">
+            <img src="assets/img/breadcrumb/br-shape-3.webp" alt="Image" class="br-shape-three position-absolute top-0 end-0 h-100">
+            <div class="container text-center ps-xxl-4">
+                <h2 class="br-title text-white">Gallery</h2>
+                <ul class="br-menu list-unstyle">
+                    <li class="fs-xxl-20"><a href="index.html">Home</a></li>
+                    <li class="fs-xxl-20">Gallery</li>
+                </ul>
+            </div>
+        </div>
+        <!-- Breadcrumb Section End -->
+
+        <!-- Gallery Section Start -->
+        <div class="container ptb-130">
+            <div class="gallery-col-wrap d-flex flex-wrap">
+                <div class="gallery-col position-relative">
+                    <a class="gallery-img d-block position-relative round-10" data-fslightbox href="assets/img/gallery/gallery-1.webp">
+                        <img src="assets/img/gallery/gallery-1.webp" alt="Image" class="round-10">
+                    </a>
+                    <a class="gallery-img d-block position-relative round-10" data-fslightbox href="assets/img/gallery/gallery-2.webp">
+                        <img src="assets/img/gallery/gallery-2.webp" alt="Image" class="round-10">
+                    </a>
+                </div>
+                <div class="gallery-col position-relative">
+                    <img src="assets/img/shape-23.webp" alt="Image" class="gallery-shape position-absolute top-0  moveHorizontal sm-none">
+                    <a class="gallery-img d-block position-relative round-10" data-fslightbox href="assets/img/gallery/gallery-3.webp">
+                        <img src="assets/img/gallery/gallery-3.webp" alt="Image" class="round-10">
+                    </a>
+                    <a class="gallery-img d-block position-relative round-10" data-fslightbox href="assets/img/gallery/gallery-4.webp">
+                        <img src="assets/img/gallery/gallery-4.webp" alt="Image" class="round-10">
+                    </a>
+                </div>
+                <div class="gallery-col position-relative">
+                    <a class="gallery-img d-block position-relative round-10" data-fslightbox href="assets/img/gallery/gallery-5.webp">
+                        <img src="assets/img/gallery/gallery-5.webp" alt="Image" class="round-10">
+                    </a>
+                    <a class="gallery-img d-block position-relative round-10" data-fslightbox href="assets/img/gallery/gallery-6.webp">
+                        <img src="assets/img/gallery/gallery-6.webp" alt="Image" class="round-10">
+                    </a>
+                </div>
+            </div>
+            <!-- <ul class="page-nav list-unstyle text-center">
+                <li><a href="gallery.html" class="d-flex flex-column justify-content-center align-items-center rounded-circle"><i class="ri-arrow-left-s-line"></i></a></li>
+                <li><a href="gallery.html" class="active d-flex flex-column justify-content-center align-items-center rounded-circle">01</a></li>
+                <li><a href="gallery.html" class="d-flex flex-column justify-content-center align-items-center rounded-circle">02</a></li>
+                <li><a href="gallery.html" class="d-flex flex-column justify-content-center align-items-center rounded-circle">03</a></li>
+                <li><a href="gallery.html" class="d-flex flex-column justify-content-center align-items-center rounded-circle"><i class="ri-arrow-right-s-line"></i></a></li>
+            </ul> -->
+        </div>
+        <!-- Gallery Section End -->
+
+      
+           <!-- Footer Start -->
+    <footer class="footer-wrap style-one position-relative index-1 pt-130">
+        <img src="assets/img/shape-1.webp" alt="Image" class="footer-shape position-absolute top-0 moveHorizontal">
+        <div class="footer-top">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-xxl-6 col-xl-6 col-lg-5 col-md-4">
+                        <a href="index.html" class="logo">
+                            <img src="assets/img/logo-white.webp" alt="Logo">
+                        </a>
+                    </div>
+                    <div class="col-xxl-5 offset-xxl-1 col-xl-6 col-lg-7 col-md-8 ps-xxl-4">
+                        <div class="footer-widget">
+                            <h2 class="text-white mb-20">Our Newsletter</h2>
+                            <form action="#" class="subscribe-form position-relative">
+                                <input type="email" placeholder="Your Email" class="w-100 h-60 text-white border-0">
+                                <button type="submit"
+                                    class="border-0 text-white fw-bold position-absolute transition">Subscribe</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="footer-widget-wrapper d-flex flex-wrap pb-30">
+                <div class="footer-widget mr-2 overflow-hidden w-10 position-relative mb-30">
+                    <div class="footer-logo" href="index.html">
+                    <img src="assets/img/logo-white.webp" alt="logo">
+                        <div class="col-12 mt-4">
+                        <p class="text-secondary">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Adipisci, ullam!</p>
+                    </div>
+                 </div>
+                </div>
+                <div class="footer-widget position-relative mb-30">
+                   <!--<h3 class="footer-widget-title fw-semibold text-white">Company Link</h3>-->
+                    <ul class="footer-menu list-unstyle mt-5">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="restaurant-menu.html">Menu</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact-us.html">Contact</a></li>
+                      
+                    </ul>
+                </div>
+                <div class="footer-widget position-relative mb-30">
+                    <h3 class="footer-widget-title fw-semibold text-white">Working Hours</h3>
+                    <ul class="working-hours list-unstyle">
+                        <li class="position-relative fs-xxl-18">
+                            <span class="d-block text_primary">Sunday - Thursday</span>
+                            <span class="d-block">08:00 am - 09:00 pm</span>
+                        </li>
+                        <li class="position-relative fs-xxl-18">
+                            <span class="d-block text_primary">Only Friday</span>
+                            <span class="d-block">03:00 pm - 09:00 pm</span>
+                        </li>
+                        <li class="position-relative fs-xxl-18">
+                            <span class="d-block text_primary">Saturday</span>
+                            <span class="d-block">Closed</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-widget position-relative mb-30">
+                    <h3 class="footer-widget-title fw-semibold text-white">Contacts</h3>
+                    <ul class="contact-info list-unstyle">
+                        <li class="position-relative fs-xxl-18"><span class="position-absolute start-0"><img
+                                    src="assets/img/icons/phone.svg" alt="Image"></span><a href="tel:7987654321">7987654321</a></li>
+                        <li class="position-relative fs-xxl-18"><span class="position-absolute start-0"><img
+                                    src="assets/img/icons/mail.svg" alt="Image"></span><a
+                                href="mailto:careers@indusgroup.co.in"><span
+                                    class="__cf_email__"
+                                    data-cfemail="533a3d353c13362732217d303c3e"></span>careers@indusgroup.co.in</a></li>
+                       
+                        <li class="position-relative fs-xxl-18"><span class="position-absolute start-0"><img
+                                    src="assets/img/icons/map.svg" alt="Image"></span>
+Flat No. 502, Galaxy Heights,
+Link Road, Andheri West,
+Mumbai – 400053,
+Maharashtra, India
+
+</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="row align-items-center ">
+                    <div class="col-12 flex flex-column  align-items-center">
+                        <div class="text-center">
+                            <span class="">Copyright &copy; 2025 <a class="text-white" href="index.html"></a> All
+                                Right
+                                Reserved.</span> <br>
+                            <span>Designed and Managed by <a class="text-white" href="https://webniqueds.com/"> Webnique
+                                    Digital Solutions</a></span>
+                        </div>
+                        <div class="text-center mt-3">
+                            <ul class="social-profile style-one list-unstyle">
+                                <li><a href="https://www.facebook.com/" target="_blank"
+                                        class="d-flex flex-column align-items-center justify-content-center rounded-circle position-relative overflow-hidden"><i
+                                            class="ri-facebook-fill"></i></a></li>
+                                <li><a href="https://www.twitter.com/" target="_blank"
+                                        class="d-flex flex-column align-items-center justify-content-center rounded-circle position-relative overflow-hidden"><i
+                                            class="ri-twitter-x-line"></i></a></li>
+                                <li><a href="https://www.linkedin.com/" target="_blank"
+                                        class="d-flex flex-column align-items-center justify-content-center rounded-circle position-relative overflow-hidden"><i
+                                            class="ri-linkedin-fill"></i></a></li>
+                                <li><a href="https://www.instagram.com/" target="_blank"
+                                        class="d-flex flex-column align-items-center justify-content-center rounded-circle position-relative overflow-hidden"><i
+                                            class="ri-instagram-line"></i></a></li>
+                                <li><a href="https://web.whatsapp.com/" target="_blank"
+                                        class="d-flex flex-column align-items-center justify-content-center rounded-circle position-relative overflow-hidden"><i
+                                            class="ri-whatsapp-line"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Footer End -->
+        
+
+        <!-- Back to Top -->
+        <button type="button" id="backtotop" class="position-fixed text-center border-0 p-0">
+            <i class="ri-arrow-up-line"></i>
+        </button>
+
+        <!-- Link of JS files -->
+        <script data-cfasync="false" src="../../cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="assets/js/bootstrap.bundle.min.js"></script>
+        <script src="assets/js/swiper-bundle.min.js"></script>
+        <script src="assets/js/fslightbox.js"></script>
+        <script src="assets/js/scrollcue.min.js"></script>
+        <script src="assets/js/main.js"></script>
+    </body>
+</html>
